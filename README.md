@@ -10,6 +10,6 @@ Cloud architect, founder of [Kamorion](https://kamorion.com). I design, build an
 
 ## Elsewhere
 
-AWS Solutions Architect Professional · AWS User Group Bordeaux organizer · [kamorion.com](https://kamorion.com)
+AWS Solutions Architect Professional · AWS User Group Bordeaux & [Cloud Native Bordeaux](https://github.com/Cloud-Native-Bordeaux) (CNCF) organizer · [kamorion.com](https://kamorion.com)
 
 Based near Bordeaux, France. Working in French and English.
